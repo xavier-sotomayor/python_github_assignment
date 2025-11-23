@@ -1,3 +1,4 @@
+print("Welcome to my python program")
 def get_sales():
     while True:
         sales_str = input("How many sales did you make today?")

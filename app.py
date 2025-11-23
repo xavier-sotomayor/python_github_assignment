@@ -12,4 +12,4 @@ def get_sales():
 
 sales = get_sales()
 weekly_sales = sales * 7
-print(f"You are on tracck to make {weekly_sales} sales this week")
+print(f"At this rate you will make {weekly_sales} sales this week")
